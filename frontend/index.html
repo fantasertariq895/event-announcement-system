@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Event Announcement System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Event Announcement System</h1>
+
+    <section class="card">
+      <h2>Subscribe for Updates</h2>
+      <form id="subscribeForm">
+        <input type="email" id="subEmail" placeholder="your@email.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="hint">Check your inbox and confirm the SNS subscription email.</p>
+      <p id="subMsg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Create New Event (demo)</h2>
+      <form id="eventForm">
+        <input type="text" id="title" placeholder="Event title" required />
+        <input type="datetime-local" id="datetime" required />
+        <input type="text" id="location" placeholder="Location" required />
+        <textarea id="description" placeholder="Short description"></textarea>
+        <button type="submit">Create Event</button>
+      </form>
+      <p id="eventMsg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Upcoming Events</h2>
+      <ul id="eventsList"></ul>
+    </section>
+  </main>
+
+  <script>
+    // *** Set this after Step 3 (API Gateway deploy) ***
+    window.API_BASE = "https://c4bpu3zvtf.execute-api.us-east-1.amazonaws.com/"; // e.g., "https://abc123.execute-api.us-east-1.amazonaws.com"
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

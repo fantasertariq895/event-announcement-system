@@ -1,0 +1,13 @@
+:root { --bg: #0f172a; --card: #111827; --text: #e5e7eb; --muted:#9ca3af; --accent:#f59e0b; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system; background: linear-gradient(120deg,#2b2f77,#4f2f68); color: var(--text); }
+.container { max-width: 860px; margin: 3rem auto; padding: 0 1rem; }
+h1 { text-align:center; margin-bottom: 2rem; letter-spacing:.5px; }
+.card { background: rgba(17,24,39,.85); backdrop-filter: blur(6px); border: 1px solid #374151; border-radius: 16px; padding: 1.25rem; margin-bottom: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+form { display:grid; gap:.75rem; grid-template-columns: 1fr; }
+input, textarea, button { padding:.8rem 1rem; border-radius:12px; border:1px solid #374151; background:#0b1020; color:var(--text); }
+button { background: var(--accent); color:#111827; font-weight:700; cursor:pointer; border:none; }
+.hint { color: var(--muted); margin:.5rem 0 0; font-size:.9rem; }
+.msg { margin:.5rem 0 0; }
+ul#eventsList { list-style:none; padding:0; margin:0; display:grid; gap:.75rem; }
+ul#eventsList li { background:#0b1020; border:1px solid #374151; padding: .8rem 1rem; border-radius:12px; }
